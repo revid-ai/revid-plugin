@@ -1,0 +1,26 @@
+{
+  "name": "revid",
+  "displayName": "Revid",
+  "version": "1.0.0",
+  "description": "Make AI videos from your coding agent with Revid's hosted MCP server: research what is going viral, render faceless videos, ads, motion graphics, songs and series, edit an existing video, and post or schedule it on your social accounts. Sign in with your Revid account on first connect.",
+  "author": {
+    "name": "Revid",
+    "email": "hello@revid.ai",
+    "url": "https://www.revid.ai"
+  },
+  "homepage": "https://www.revid.ai",
+  "repository": "https://github.com/revid-ai/revid-plugin",
+  "license": "MIT",
+  "keywords": [
+    "revid",
+    "video",
+    "ai video",
+    "video generation",
+    "ugc ads",
+    "motion graphics",
+    "short-form",
+    "tiktok",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}

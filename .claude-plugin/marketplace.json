@@ -1,0 +1,19 @@
+{
+  "name": "revid",
+  "owner": {
+    "name": "Revid",
+    "email": "hello@revid.ai"
+  },
+  "metadata": {
+    "description": "The Revid plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "revid",
+      "source": "./",
+      "description": "Make AI videos from your coding agent with Revid's hosted MCP server: research what is going viral, render faceless videos, ads, motion graphics, songs and series, edit an existing video, and post or schedule it on your social accounts. Sign in with your Revid account on first connect.",
+      "category": "productivity",
+      "homepage": "https://www.revid.ai"
+    }
+  ]
+}
